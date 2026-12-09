@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "ekamula",
+  "displayName": "Ekamula",
+  "version": "1.0.0",
+  "description": "Long-term memory for your AI",
+  "author": "Walkover",
+  "icon": "assets/ekamula-logo.png",
+  "category": "Productivity",
+  "exampleQueries": [],
+  "apps": [],
+  "mcpServers": [
+    "ekamula.mcp.json"
+  ],
+  "skills": []
+}
