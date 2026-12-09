@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ekamula/mcp",
+  "title": "Ekamula",
+  "description": "Long-term memory for your AI",
+  "version": "1.0.0",
+  "websiteUrl": "https://ekamula.com",
+  "repository": {
+    "url": "https://github.com/walkover-mcp/ekamula",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/walkover-mcp/ekamula/main/assets/ekamula-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ekamula.com/mcp"
+    }
+  ]
+}

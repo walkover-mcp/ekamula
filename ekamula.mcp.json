@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "mcpServers": {
+    "ekamula": {
+      "type": "streamable-http",
+      "url": "https://mcp.ekamula.com/mcp",
+      "description": "Long-term memory for your AI"
+    }
+  }
+}

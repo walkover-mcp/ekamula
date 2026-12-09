@@ -1,0 +1,11 @@
+{
+  "name": "ekamula",
+  "version": "1.0.0",
+  "description": "Long-term memory for your AI",
+  "mcpServers": {
+    "ekamula": {
+      "httpUrl": "https://mcp.ekamula.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
