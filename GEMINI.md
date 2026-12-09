@@ -24,6 +24,20 @@ Complete the browser sign-in that Gemini CLI opens. To sign in again, run `/mcp 
 
 The tool list is available after sign-in. Use only the tools the server lists. Do not assume other capabilities.
 
+Read-only tools:
+- `get_ekamula_api_docs`
+- `quickstart-ekamula`
+- `search_ekamula_docs`
+- `search_memory`
+
+Write/delete tools:
+- `call_any_api_of_ekamula`
+- `forget`
+- `remember`
+- `request_access`
+- `send_feedback_to_ekamula`
+- `setup_status`
+
 ## Links
 
 - Website: https://ekamula.com/

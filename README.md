@@ -22,6 +22,20 @@ It is a remote MCP server (Streamable HTTP) at `https://mcp.ekamula.com/mcp`. No
 ## Tools
 The tool list is shown by your AI tool after you sign in.
 
+Read-only tools:
+- `get_ekamula_api_docs`
+- `quickstart-ekamula`
+- `search_ekamula_docs`
+- `search_memory`
+
+Write/delete tools:
+- `call_any_api_of_ekamula`
+- `forget`
+- `remember`
+- `request_access`
+- `send_feedback_to_ekamula`
+- `setup_status`
+
 ## Connect from Cline
 Open **MCP Servers → Configure MCP Servers** and add this to `cline_mcp_settings.json`:
 ```json

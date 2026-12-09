@@ -33,3 +33,17 @@ Use only the tools the server lists. Never save passwords, keys, tokens or card 
 
 ## Tools
 The tool list is available after sign-in.
+
+Read-only tools:
+- `get_ekamula_api_docs`
+- `quickstart-ekamula`
+- `search_ekamula_docs`
+- `search_memory`
+
+Write/delete tools:
+- `call_any_api_of_ekamula`
+- `forget`
+- `remember`
+- `request_access`
+- `send_feedback_to_ekamula`
+- `setup_status`
