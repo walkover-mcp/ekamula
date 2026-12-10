@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.ekamula/mcp",
+  "name": "com.ekamula.mcp/mcp",
   "title": "Ekamula",
   "description": "Long-term memory for your AI",
   "version": "1.0.0",
