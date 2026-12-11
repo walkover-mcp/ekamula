@@ -2,6 +2,8 @@
 
 # Ekamula MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-walkover-mcp-ekamula-994fe819/badge.svg)](https://www.tensorblock.co/mcp/servers/github-walkover-mcp-ekamula-994fe819)
+
 **[Ekamula](https://ekamula.com): long-term memory for your AI.**
 
 Say it once. Every AI remembers.
